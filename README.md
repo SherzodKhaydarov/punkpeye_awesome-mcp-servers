@@ -97,6 +97,7 @@ Cloud platform service integration. Enables management and interaction with clou
 - [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) 🎖️ 📇 ☁️ - Integration with Cloudflare services including Workers, KV, R2, and D1
 - [Kubernetes MCP Server](https://github.com/strowk/mcp-k8s-go) - 🏎️ ☁️/🏠 Kubernetes cluster operations through MCP
 - [@flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) - 📇 ☁️/🏠 Typescript implementation of Kubernetes cluster operations for pods, deployments, services.
+- [A2A Paid Gateway](https://a2a.intelliliving.kr) ☁️ - Hosted MCP and A2A gateway that meters skill calls against prepaid credits, with a free trial key and `402` responses when credit runs out.
 
 ### 🖥️ <a name="command-line"></a>Command Line
 
